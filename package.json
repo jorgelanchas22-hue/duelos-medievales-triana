@@ -1,0 +1,19 @@
+{
+  "name": "duelos-medievales-triana",
+  "version": "1.0.0",
+  "description": "Aula de Historia y duelos orales en vivo",
+  "main": "firebase-api.js",
+  "scripts": {
+    "build": "python3 build.py",
+    "test": "node test-duel.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^6.0.0",
+    "firebase": "^13.4.0"
+  },
+  "private": true
+}

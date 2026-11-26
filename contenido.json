@@ -1,0 +1,1067 @@
+{
+  "title": "Del resurgir urbano a la crisis de la Edad Media",
+  "blocks": [
+    {
+      "id": 1,
+      "title": "Los cambios del siglo XI",
+      "bookSection": 1,
+      "pages": "170–171",
+      "hook": "¿Cómo puede una mejora en el campo hacer crecer una ciudad?",
+      "intro": "Desde el siglo XI, la mayor estabilidad y las mejoras agrícolas favorecieron el crecimiento de la producción y de la población. Campo y ciudad quedaron cada vez más relacionados.",
+      "ideas": [
+        "Se amplió el espacio cultivado mediante roturaciones y desecaciones.",
+        "El abono, el regadío y la rotación trienal mejoraron los cultivos.",
+        "El arado de vertedera, los animales de tiro y los molinos facilitaron el trabajo."
+      ],
+      "outline": [
+        "Situación inicial y estabilidad",
+        "Ampliación de tierras cultivadas",
+        "Métodos de cultivo e innovaciones",
+        "Producción, población y emigración"
+      ],
+      "terms": [
+        "Roturación: transformación de terrenos en campos de cultivo.",
+        "Barbecho: tierra que se deja temporalmente sin cultivar.",
+        "Rotación trienal: alternancia anual de cultivos y barbecho en tres partes."
+      ],
+      "cause": "Mejoras agrícolas → más alimentos → crecimiento de la población → mayor demanda y emigración a las ciudades"
+    },
+    {
+      "id": 2,
+      "title": "El resurgir de las ciudades",
+      "bookSection": 2,
+      "pages": "172–173",
+      "hook": "¿Por qué dejar el campo para instalarse en un burgo?",
+      "intro": "Los intercambios comerciales favorecieron el crecimiento de antiguos núcleos urbanos y la aparición de burgos. Sus habitantes buscaron libertades y formas propias de gobierno.",
+      "ideas": [
+        "Los mercados atraían a campesinos, artesanos y comerciantes.",
+        "Puentes, puertos y rutas favorecían el crecimiento de los burgos.",
+        "Los fueros concedían libertades; los concejos organizaban el gobierno municipal."
+      ],
+      "outline": [
+        "Causas del resurgir urbano",
+        "Burgos y burgueses",
+        "Fueros y libertades",
+        "Gobierno y espacio urbano"
+      ],
+      "terms": [
+        "Burgo: núcleo urbano donde se instalaban artesanos y comerciantes.",
+        "Fuero: documento que reconocía derechos y privilegios a una población.",
+        "Patriciado urbano: familias ricas que controlaban el gobierno municipal."
+      ],
+      "cause": "Excedentes y comercio → mercados → instalación de artesanos y mercaderes → crecimiento de los burgos"
+    },
+    {
+      "id": 3,
+      "title": "La ciudad como centro económico",
+      "bookSection": 3,
+      "pages": "174–175",
+      "hook": "¿Se podía conseguir riqueza sin poseer grandes tierras?",
+      "intro": "Las ciudades concentraron talleres, mercados y actividades financieras. La burguesía basaba su riqueza en el trabajo, los intercambios y los negocios.",
+      "ideas": [
+        "La alta burguesía reunía a grandes comerciantes y banqueros; la pequeña, a artesanos y pequeños comerciantes.",
+        "Los talleres producían y vendían objetos; mercados y ferias reunían a compradores y vendedores.",
+        "Las rutas y nuevas técnicas comerciales conectaban ciudades y regiones."
+      ],
+      "outline": [
+        "Grupos de la sociedad urbana",
+        "Actividad artesanal",
+        "Expansión comercial y rutas",
+        "Moneda y nuevas técnicas comerciales"
+      ],
+      "terms": [
+        "Feria: mercado extraordinario celebrado periódicamente.",
+        "Lonja: edificio destinado a intercambios comerciales.",
+        "Letra de cambio: documento que ordenaba un pago a otra persona en un plazo."
+      ],
+      "cause": "Mayor producción y seguridad → expansión de los intercambios → crecimiento de talleres, ferias y negocios"
+    },
+    {
+      "id": 4,
+      "title": "Los gremios",
+      "bookSection": 4,
+      "pages": "176–177",
+      "hook": "¿Podía cualquiera abrir un taller medieval?",
+      "intro": "Los artesanos de un mismo oficio o de oficios relacionados se agrupaban en gremios. Estas asociaciones defendían intereses comunes y regulaban el trabajo.",
+      "ideas": [
+        "Los gremios tenían estatutos y fondos para ayudar a sus miembros.",
+        "El taller se organizaba en maestros, oficiales y aprendices.",
+        "Acceder a la categoría de maestro estaba sujeto a condiciones y podía exigir una obra maestra."
+      ],
+      "outline": [
+        "Definición y funciones del gremio",
+        "Normas y ayuda mutua",
+        "Categorías del taller",
+        "Acceso al oficio y participación de las mujeres"
+      ],
+      "terms": [
+        "Maestro: dueño del taller y experto en el oficio.",
+        "Oficial: artesano que trabajaba a sueldo del maestro.",
+        "Aprendiz: ayudante que aprendía el oficio."
+      ],
+      "cause": "Intereses comunes de los artesanos → asociación en gremios → normas del oficio y organización del aprendizaje"
+    },
+    {
+      "id": 5,
+      "title": "Hacia el fin del feudalismo",
+      "bookSection": 5,
+      "pages": "178–179",
+      "hook": "¿Por qué les interesaba a los reyes apoyar a los burgueses?",
+      "intro": "La monarquía reforzó su autoridad con apoyo de la burguesía y nuevas instituciones. La nobleza y la Iglesia conservaron una influencia importante.",
+      "ideas": [
+        "Los reyes concedían privilegios; los burgueses aportaban impuestos.",
+        "Consejos reales y asambleas ayudaban a gobernar territorios más extensos.",
+        "La Iglesia mantenía poder social, político y económico; surgieron órdenes mendicantes y conflictos religiosos."
+      ],
+      "outline": [
+        "Apoyo mutuo entre rey y burguesía",
+        "Ampliación territorial y derecho romano",
+        "Consejos y asambleas",
+        "Poder de la Iglesia y cruzadas"
+      ],
+      "terms": [
+        "Consejo Real: personas que asesoraban al monarca en tareas de gobierno.",
+        "Orden mendicante: comunidad religiosa que predicaba la pobreza y vivía de limosnas.",
+        "Cruzadas: expediciones militares cristianas relacionadas con Tierra Santa."
+      ],
+      "cause": "Apoyo económico de la burguesía → más recursos para el rey → fortalecimiento de la autoridad monárquica"
+    },
+    {
+      "id": 6,
+      "title": "La ciudad como centro cultural",
+      "bookSection": 6,
+      "pages": "180–181",
+      "hook": "¿Por qué una ciudad de comerciantes necesita escuelas?",
+      "intro": "El desarrollo urbano y los negocios aumentaron la demanda de formación. Las escuelas y universidades ampliaron los espacios de aprendizaje y circulación de conocimientos.",
+      "ideas": [
+        "Las escuelas catedralicias dependían del obispo y las municipales del ayuntamiento.",
+        "Las universidades buscaron autonomía y utilizaban el latín en sus estudios.",
+        "Se difundieron conocimientos matemáticos y avances en navegación y tecnología."
+      ],
+      "outline": [
+        "Causas del desarrollo cultural",
+        "Escuelas urbanas",
+        "Origen y funcionamiento de las universidades",
+        "Avances científicos y técnicos"
+      ],
+      "terms": [
+        "Escuela municipal: centro creado por el gobierno de la ciudad.",
+        "Autonomía universitaria: capacidad de organizarse con mayor independencia.",
+        "Portulano: carta náutica que ayudaba a la navegación."
+      ],
+      "cause": "Desarrollo urbano y negocios → necesidad de formación → escuelas y universidades → difusión del conocimiento"
+    },
+    {
+      "id": 7,
+      "title": "Crisis agrícola y demográfica",
+      "bookSection": 11,
+      "pages": "190–191",
+      "hook": "¿Qué sucede cuando las cosechas ya no bastan?",
+      "intro": "A comienzos del siglo XIV se combinaron dificultades agrícolas, hambre, epidemias y guerras. La crisis afectó a la población y a la producción.",
+      "ideas": [
+        "Las tierras marginales rendían poco y el mal tiempo dañaba las cosechas.",
+        "La escasez de cereal provocaba hambrunas y encarecimiento de los alimentos.",
+        "La peste y las guerras agravaron la caída de la población y el abandono de cultivos."
+      ],
+      "outline": [
+        "Causas de la crisis agrícola",
+        "Hambre y carestía",
+        "Llegada y expansión de la peste",
+        "Consecuencias demográficas y económicas"
+      ],
+      "terms": [
+        "Hambruna: escasez generalizada de alimentos.",
+        "Carestía: escasez o encarecimiento de productos necesarios.",
+        "Crisis demográfica: alteración grave de la población, aquí asociada a su descenso."
+      ],
+      "cause": "Malas cosechas → escasez y hambre → población debilitada; epidemias y guerras agravan la crisis"
+    },
+    {
+      "id": 8,
+      "title": "La peste negra",
+      "bookSection": 12,
+      "pages": "192–193",
+      "hook": "¿Cómo distinguir una creencia sobre una enfermedad de una explicación comprobada?",
+      "intro": "Muchas personas medievales interpretaron la peste como un castigo divino. Hoy se conoce su causa bacteriana; estudiar ambas explicaciones exige distinguir creencias y conocimientos.",
+      "ideas": [
+        "La peste es causada por la bacteria Yersinia pestis; las pulgas infectadas pueden transmitirla.",
+        "La forma neumónica puede transmitirse entre personas por partículas respiratorias.",
+        "La epidemia alteró el trabajo, los cuidados y las relaciones sociales; se adoptaron medidas como la cuarentena."
+      ],
+      "outline": [
+        "Creencias medievales y explicación actual",
+        "Contagio y formas de la enfermedad",
+        "Medidas de prevención históricas",
+        "Consecuencias sociales y culturales"
+      ],
+      "terms": [
+        "Bubón: ganglio linfático inflamado y doloroso.",
+        "Cuarentena: separación preventiva durante un periodo.",
+        "Testimonio histórico: relato que aporta información sobre una época."
+      ],
+      "cause": "Desconocimiento y miedo → explicaciones religiosas y medidas de aislamiento → cambios en la vida cotidiana"
+    },
+    {
+      "id": 9,
+      "title": "Conflictos sociales y políticos",
+      "bookSection": 13,
+      "pages": "194–195",
+      "hook": "¿Por qué una crisis económica puede provocar una revuelta?",
+      "intro": "El hambre, los impuestos y el empeoramiento de las condiciones de vida alimentaron revueltas rurales y urbanas. También se intensificó la persecución de minorías.",
+      "ideas": [
+        "Los campesinos protestaban contra las cargas señoriales y la servidumbre.",
+        "Las clases populares urbanas reclamaban trabajo, mejores salarios y participación política.",
+        "Las minorías judías sufrieron acusaciones falsas y violencia; no eran responsables de la peste."
+      ],
+      "outline": [
+        "Causas de las revueltas campesinas",
+        "Ejemplos y represión",
+        "Causas y demandas de las revueltas urbanas",
+        "Persecución de minorías"
+      ],
+      "terms": [
+        "Revuelta antiseñorial: levantamiento contra el poder o las cargas de los señores.",
+        "Represión: acciones para sofocar una protesta o levantamiento.",
+        "Hacinamiento: acumulación de muchas personas en un espacio insuficiente."
+      ],
+      "cause": "Hambre, cargas y desempleo → descontento → revueltas; la crisis también favoreció persecuciones injustas"
+    },
+    {
+      "id": 10,
+      "title": "El fin de la Europa medieval",
+      "bookSection": 14,
+      "pages": "196–197",
+      "hook": "¿Puede una época de guerras ser también una época de cambios culturales?",
+      "intro": "La rivalidad entre monarquías provocó conflictos como la guerra de los Cien Años. Al mismo tiempo, continuaron los cambios culturales y técnicos.",
+      "ideas": [
+        "Francia e Inglaterra se enfrentaron por intereses dinásticos, territoriales y económicos.",
+        "Las guerras dañaron la producción y aumentaron las cargas de la población.",
+        "La consolidación monárquica y la difusión de la imprenta formaron parte de los cambios del final de la Edad Media."
+      ],
+      "outline": [
+        "Rivalidades entre monarquías",
+        "Causas de la guerra de los Cien Años",
+        "Consecuencias de la guerra",
+        "Transformaciones culturales y técnicas"
+      ],
+      "terms": [
+        "Dinástico: relacionado con una familia que ocupa el trono.",
+        "Mercenario: soldado que combate a cambio de una paga.",
+        "Imprenta: técnica que permitió multiplicar las copias de textos."
+      ],
+      "cause": "Rivalidades dinásticas, territoriales y comerciales → guerra → daños y cambios en el poder de las monarquías"
+    }
+  ],
+  "questions": [
+    {
+      "id": "001",
+      "block": 1,
+      "q": "¿Qué significaba roturar una tierra?",
+      "answer": "Transformar un terreno no cultivado, por ejemplo un bosque, en un campo de cultivo.",
+      "minimum": "Transformar un terreno no cultivado, por ejemplo un bosque, en un campo de cultivo.",
+      "source": "Capturas aportadas del tema 6, pp. 170–171."
+    },
+    {
+      "id": "002",
+      "block": 1,
+      "q": "¿Qué se conseguía al desecar una zona pantanosa?",
+      "answer": "Obtener nuevas tierras para cultivar.",
+      "minimum": "Obtener nuevas tierras para cultivar.",
+      "source": "Capturas aportadas del tema 6, pp. 170–171."
+    },
+    {
+      "id": "003",
+      "block": 1,
+      "q": "¿En cuántas partes se dividía la tierra en la rotación trienal?",
+      "answer": "En tres partes.",
+      "minimum": "En tres partes.",
+      "source": "Capturas aportadas del tema 6, pp. 170–171."
+    },
+    {
+      "id": "004",
+      "block": 1,
+      "q": "¿Qué es el barbecho?",
+      "answer": "Dejar una parte de la tierra temporalmente sin cultivar.",
+      "minimum": "Dejar una parte de la tierra temporalmente sin cultivar.",
+      "source": "Capturas aportadas del tema 6, pp. 170–171."
+    },
+    {
+      "id": "005",
+      "block": 1,
+      "q": "¿Para qué se utilizaba el abono?",
+      "answer": "Para fertilizar la tierra y mejorar su rendimiento.",
+      "minimum": "Para fertilizar la tierra y mejorar su rendimiento.",
+      "source": "Capturas aportadas del tema 6, pp. 170–171."
+    },
+    {
+      "id": "006",
+      "block": 1,
+      "q": "¿Qué ventaja tenía el arado de vertedera?",
+      "answer": "Removía la tierra con mayor profundidad y facilitaba su cultivo.",
+      "minimum": "Removía la tierra con mayor profundidad y facilitaba su cultivo.",
+      "source": "Capturas aportadas del tema 6, pp. 170–171."
+    },
+    {
+      "id": "007",
+      "block": 1,
+      "q": "¿Qué tarea facilitaban los molinos?",
+      "answer": "Moler el grano.",
+      "minimum": "Moler el grano.",
+      "source": "Capturas aportadas del tema 6, pp. 170–171."
+    },
+    {
+      "id": "008",
+      "block": 1,
+      "q": "Explica una relación entre las mejoras agrícolas y el crecimiento de la población.",
+      "answer": "La mayor producción proporcionaba más alimentos y favorecía una mejor alimentación, lo que contribuía al crecimiento de la población.",
+      "minimum": "La mayor producción proporcionaba más alimentos y favorecía una mejor alimentación, lo que contribuía al crecimiento de la población.",
+      "source": "Capturas aportadas del tema 6, pp. 170–171."
+    },
+    {
+      "id": "009",
+      "block": 1,
+      "q": "Verdadero o falso y justifica: en la rotación trienal las tres partes se dejaban en barbecho al mismo tiempo.",
+      "answer": "Falso. Se alternaban cultivos y una parte en barbecho.",
+      "minimum": "Falso. Se alternaban cultivos y una parte en barbecho.",
+      "source": "Capturas aportadas del tema 6, pp. 170–171."
+    },
+    {
+      "id": "010",
+      "block": 1,
+      "q": "Verdadero o falso y justifica: el crecimiento de la población aumentó la demanda de alimentos.",
+      "answer": "Verdadero. Había más personas a las que alimentar.",
+      "minimum": "Verdadero. Había más personas a las que alimentar.",
+      "source": "Capturas aportadas del tema 6, pp. 170–171."
+    },
+    {
+      "id": "011",
+      "block": 2,
+      "q": "¿Qué era un burgo?",
+      "answer": "Un núcleo urbano donde se instalaban artesanos y comerciantes.",
+      "minimum": "Un núcleo urbano donde se instalaban artesanos y comerciantes.",
+      "source": "Capturas aportadas del tema 6, pp. 172–173."
+    },
+    {
+      "id": "012",
+      "block": 2,
+      "q": "¿Qué son los excedentes agrícolas?",
+      "answer": "Los productos agrícolas que sobran después de cubrir las necesidades de quien los produce.",
+      "minimum": "Los productos agrícolas que sobran después de cubrir las necesidades de quien los produce.",
+      "source": "Capturas aportadas del tema 6, pp. 172–173."
+    },
+    {
+      "id": "013",
+      "block": 2,
+      "q": "¿Por qué los mercados favorecían el crecimiento de los burgos?",
+      "answer": "Atraían intercambios y favorecían que artesanos y comerciantes se instalaran allí.",
+      "minimum": "Atraían intercambios y favorecían que artesanos y comerciantes se instalaran allí.",
+      "source": "Capturas aportadas del tema 6, pp. 172–173."
+    },
+    {
+      "id": "014",
+      "block": 2,
+      "q": "Cita dos emplazamientos que favorecían el crecimiento de una ciudad medieval.",
+      "answer": "Por ejemplo, un puerto y la proximidad de un puente o de una ruta comercial. Se admiten dos de esos elementos.",
+      "minimum": "Por ejemplo, un puerto y la proximidad de un puente o de una ruta comercial. Se admiten dos de esos elementos.",
+      "source": "Capturas aportadas del tema 6, pp. 172–173."
+    },
+    {
+      "id": "015",
+      "block": 2,
+      "q": "¿Qué era un fuero o carta de privilegios?",
+      "answer": "Un documento que reconocía derechos y privilegios a los habitantes de una población.",
+      "minimum": "Un documento que reconocía derechos y privilegios a los habitantes de una población.",
+      "source": "Capturas aportadas del tema 6, pp. 172–173."
+    },
+    {
+      "id": "016",
+      "block": 2,
+      "q": "¿Qué recibía el rey de los burgueses a cambio de concederles privilegios?",
+      "answer": "Impuestos o aportaciones económicas.",
+      "minimum": "Impuestos o aportaciones económicas.",
+      "source": "Capturas aportadas del tema 6, pp. 172–173."
+    },
+    {
+      "id": "017",
+      "block": 2,
+      "q": "¿Quién presidía el concejo municipal?",
+      "answer": "El alcalde.",
+      "minimum": "El alcalde.",
+      "source": "Capturas aportadas del tema 6, pp. 172–173."
+    },
+    {
+      "id": "018",
+      "block": 2,
+      "q": "¿Qué era el patriciado urbano?",
+      "answer": "El grupo de familias ricas que llegó a controlar el gobierno municipal.",
+      "minimum": "El grupo de familias ricas que llegó a controlar el gobierno municipal.",
+      "source": "Capturas aportadas del tema 6, pp. 172–173."
+    },
+    {
+      "id": "019",
+      "block": 2,
+      "q": "Verdadero o falso y justifica: las calles de la ciudad medieval solían formar un trazado regular y planificado.",
+      "answer": "Falso. El trazado solía ser irregular y las calles estrechas.",
+      "minimum": "Falso. El trazado solía ser irregular y las calles estrechas.",
+      "source": "Capturas aportadas del tema 6, pp. 172–173."
+    },
+    {
+      "id": "020",
+      "block": 2,
+      "q": "Verdadero o falso y justifica: los suburbios se desarrollaban fuera de las murallas.",
+      "answer": "Verdadero. Eran barrios surgidos en el exterior del recinto amurallado.",
+      "minimum": "Verdadero. Eran barrios surgidos en el exterior del recinto amurallado.",
+      "source": "Capturas aportadas del tema 6, pp. 172–173."
+    },
+    {
+      "id": "021",
+      "block": 3,
+      "q": "¿En qué actividades basaba su riqueza la burguesía?",
+      "answer": "En actividades artesanales, comerciales o financieras, en vez de basarla principalmente en la posesión de tierras.",
+      "minimum": "En actividades artesanales, comerciales o financieras, en vez de basarla principalmente en la posesión de tierras.",
+      "source": "Capturas aportadas del tema 6, pp. 174–175."
+    },
+    {
+      "id": "022",
+      "block": 3,
+      "q": "¿Qué dos ocupaciones caracterizaban a la alta burguesía?",
+      "answer": "Grandes comerciantes y banqueros.",
+      "minimum": "Grandes comerciantes y banqueros.",
+      "source": "Capturas aportadas del tema 6, pp. 174–175."
+    },
+    {
+      "id": "023",
+      "block": 3,
+      "q": "¿Quiénes formaban principalmente la pequeña burguesía?",
+      "answer": "Artesanos y pequeños comerciantes.",
+      "minimum": "Artesanos y pequeños comerciantes.",
+      "source": "Capturas aportadas del tema 6, pp. 174–175."
+    },
+    {
+      "id": "024",
+      "block": 3,
+      "q": "¿Dónde se realizaba la producción artesanal urbana?",
+      "answer": "En pequeños talleres, a menudo situados en la vivienda del artesano.",
+      "minimum": "En pequeños talleres, a menudo situados en la vivienda del artesano.",
+      "source": "Capturas aportadas del tema 6, pp. 174–175."
+    },
+    {
+      "id": "025",
+      "block": 3,
+      "q": "¿Qué era una lonja?",
+      "answer": "Un edificio donde se realizaban intercambios comerciales.",
+      "minimum": "Un edificio donde se realizaban intercambios comerciales.",
+      "source": "Capturas aportadas del tema 6, pp. 174–175."
+    },
+    {
+      "id": "026",
+      "block": 3,
+      "q": "¿Qué era una feria medieval?",
+      "answer": "Un mercado extraordinario celebrado periódicamente.",
+      "minimum": "Un mercado extraordinario celebrado periódicamente.",
+      "source": "Capturas aportadas del tema 6, pp. 174–175."
+    },
+    {
+      "id": "027",
+      "block": 3,
+      "q": "¿Qué dos grandes regiones destacaban como centros comerciales en la Baja Edad Media?",
+      "answer": "Flandes y el norte de Italia.",
+      "minimum": "Flandes y el norte de Italia.",
+      "source": "Capturas aportadas del tema 6, pp. 174–175."
+    },
+    {
+      "id": "028",
+      "block": 3,
+      "q": "¿Para qué servía una letra de cambio?",
+      "answer": "Para ordenar por escrito a otra persona el pago de una cantidad en un plazo determinado.",
+      "minimum": "Para ordenar por escrito a otra persona el pago de una cantidad en un plazo determinado.",
+      "source": "Capturas aportadas del tema 6, pp. 174–175."
+    },
+    {
+      "id": "029",
+      "block": 3,
+      "q": "Verdadero o falso y justifica: las nuevas técnicas comerciales dificultaron los intercambios.",
+      "answer": "Falso. Los facilitaron, por ejemplo mediante el uso de moneda y letras de cambio.",
+      "minimum": "Falso. Los facilitaron, por ejemplo mediante el uso de moneda y letras de cambio.",
+      "source": "Capturas aportadas del tema 6, pp. 174–175."
+    },
+    {
+      "id": "030",
+      "block": 3,
+      "q": "Verdadero o falso y justifica: la Hansa era una asociación de ciudades comerciales del norte de Europa.",
+      "answer": "Verdadero. Agrupaba ciudades del entorno del mar del Norte y del Báltico para proteger sus intereses comerciales.",
+      "minimum": "Verdadero. Agrupaba ciudades del entorno del mar del Norte y del Báltico para proteger sus intereses comerciales.",
+      "source": "Capturas aportadas del tema 6, pp. 174–175."
+    },
+    {
+      "id": "031",
+      "block": 4,
+      "q": "¿Qué era un gremio?",
+      "answer": "Una asociación de artesanos de un mismo oficio o de oficios relacionados.",
+      "minimum": "Una asociación de artesanos de un mismo oficio o de oficios relacionados.",
+      "source": "Capturas aportadas del tema 6, pp. 176–177."
+    },
+    {
+      "id": "032",
+      "block": 4,
+      "q": "¿Qué finalidad de ayuda mutua tenían los gremios?",
+      "answer": "Ayudar a sus miembros cuando pasaban dificultades.",
+      "minimum": "Ayudar a sus miembros cuando pasaban dificultades.",
+      "source": "Capturas aportadas del tema 6, pp. 176–177."
+    },
+    {
+      "id": "033",
+      "block": 4,
+      "q": "¿Qué era un estatuto gremial?",
+      "answer": "Un conjunto de normas que regulaba el oficio y la actividad de sus miembros.",
+      "minimum": "Un conjunto de normas que regulaba el oficio y la actividad de sus miembros.",
+      "source": "Capturas aportadas del tema 6, pp. 176–177."
+    },
+    {
+      "id": "034",
+      "block": 4,
+      "q": "¿De dónde procedían los recursos del fondo común del gremio?",
+      "answer": "De las aportaciones de sus miembros.",
+      "minimum": "De las aportaciones de sus miembros.",
+      "source": "Capturas aportadas del tema 6, pp. 176–177."
+    },
+    {
+      "id": "035",
+      "block": 4,
+      "q": "¿Quién era el dueño del taller y de sus herramientas?",
+      "answer": "El maestro.",
+      "minimum": "El maestro.",
+      "source": "Capturas aportadas del tema 6, pp. 176–177."
+    },
+    {
+      "id": "036",
+      "block": 4,
+      "q": "¿Qué categoría del taller trabajaba a sueldo del maestro?",
+      "answer": "El oficial.",
+      "minimum": "El oficial.",
+      "source": "Capturas aportadas del tema 6, pp. 176–177."
+    },
+    {
+      "id": "037",
+      "block": 4,
+      "q": "¿Qué hacía un aprendiz?",
+      "answer": "Aprendía el oficio trabajando como ayudante en el taller.",
+      "minimum": "Aprendía el oficio trabajando como ayudante en el taller.",
+      "source": "Capturas aportadas del tema 6, pp. 176–177."
+    },
+    {
+      "id": "038",
+      "block": 4,
+      "q": "¿Para qué podía exigirse una obra maestra?",
+      "answer": "Para demostrar el dominio del oficio y acceder a la categoría de maestro.",
+      "minimum": "Para demostrar el dominio del oficio y acceder a la categoría de maestro.",
+      "source": "Capturas aportadas del tema 6, pp. 176–177."
+    },
+    {
+      "id": "039",
+      "block": 4,
+      "q": "Verdadero o falso y justifica: maestro, oficial y aprendiz tenían la misma función dentro del taller.",
+      "answer": "Falso. El maestro dirigía y poseía el taller; el oficial trabajaba a sueldo y el aprendiz aprendía el oficio.",
+      "minimum": "Falso. El maestro dirigía y poseía el taller; el oficial trabajaba a sueldo y el aprendiz aprendía el oficio.",
+      "source": "Capturas aportadas del tema 6, pp. 176–177."
+    },
+    {
+      "id": "040",
+      "block": 4,
+      "q": "Verdadero o falso y justifica: ayudar en un taller significaba que las mujeres eran admitidas normalmente como miembros del gremio.",
+      "answer": "Falso. Muchas mujeres colaboraban en el trabajo, pero la mayoría de los gremios no las admitía como miembros.",
+      "minimum": "Falso. Muchas mujeres colaboraban en el trabajo, pero la mayoría de los gremios no las admitía como miembros.",
+      "source": "Capturas aportadas del tema 6, pp. 176–177."
+    },
+    {
+      "id": "041",
+      "block": 5,
+      "q": "¿Por qué apoyaba la burguesía a los monarcas?",
+      "answer": "Porque buscaba libertades y protección frente al poder señorial.",
+      "minimum": "Porque buscaba libertades y protección frente al poder señorial.",
+      "source": "Capturas aportadas del tema 6, pp. 178–179."
+    },
+    {
+      "id": "042",
+      "block": 5,
+      "q": "¿Cómo ayudaban los impuestos burgueses al fortalecimiento del rey?",
+      "answer": "Le proporcionaban recursos para gobernar y enfrentarse a la nobleza feudal.",
+      "minimum": "Le proporcionaban recursos para gobernar y enfrentarse a la nobleza feudal.",
+      "source": "Capturas aportadas del tema 6, pp. 178–179."
+    },
+    {
+      "id": "043",
+      "block": 5,
+      "q": "Cita dos formas de ampliar los territorios de un monarca.",
+      "answer": "Por ejemplo, matrimonios y conquistas. También se admiten herencias y compras de tierras.",
+      "minimum": "Por ejemplo, matrimonios y conquistas. También se admiten herencias y compras de tierras.",
+      "source": "Capturas aportadas del tema 6, pp. 178–179."
+    },
+    {
+      "id": "044",
+      "block": 5,
+      "q": "¿Qué función tenían los consejos reales?",
+      "answer": "Asesorar y ayudar al monarca en la administración y el gobierno.",
+      "minimum": "Asesorar y ayudar al monarca en la administración y el gobierno.",
+      "source": "Capturas aportadas del tema 6, pp. 178–179."
+    },
+    {
+      "id": "045",
+      "block": 5,
+      "q": "¿Qué tres grupos estaban representados en las asambleas descritas en el libro?",
+      "answer": "Nobleza, clero y burguesía.",
+      "minimum": "Nobleza, clero y burguesía.",
+      "source": "Capturas aportadas del tema 6, pp. 178–179."
+    },
+    {
+      "id": "046",
+      "block": 5,
+      "q": "¿Cómo se llamaba la asamblea del reino de Inglaterra?",
+      "answer": "Parlamento.",
+      "minimum": "Parlamento.",
+      "source": "Capturas aportadas del tema 6, pp. 178–179."
+    },
+    {
+      "id": "047",
+      "block": 5,
+      "q": "¿Qué caracteriza a las órdenes mendicantes?",
+      "answer": "Predicaban la pobreza y vivían de limosnas.",
+      "minimum": "Predicaban la pobreza y vivían de limosnas.",
+      "source": "Capturas aportadas del tema 6, pp. 178–179."
+    },
+    {
+      "id": "048",
+      "block": 5,
+      "q": "¿Qué fueron las cruzadas?",
+      "answer": "Expediciones militares cristianas relacionadas con la conquista y defensa de Tierra Santa.",
+      "minimum": "Expediciones militares cristianas relacionadas con la conquista y defensa de Tierra Santa.",
+      "source": "Capturas aportadas del tema 6, pp. 178–179."
+    },
+    {
+      "id": "049",
+      "block": 5,
+      "q": "Verdadero o falso y justifica: el fortalecimiento de los reyes hizo desaparecer inmediatamente el poder de la Iglesia.",
+      "answer": "Falso. La Iglesia conservó una influencia social, política y económica importante.",
+      "minimum": "Falso. La Iglesia conservó una influencia social, política y económica importante.",
+      "source": "Capturas aportadas del tema 6, pp. 178–179."
+    },
+    {
+      "id": "050",
+      "block": 5,
+      "q": "Verdadero o falso y justifica: los estamentos tenían un voto cada uno en las asambleas descritas.",
+      "answer": "Verdadero. Ese sistema permitía que nobleza y clero sumaran dos votos frente al de la burguesía.",
+      "minimum": "Verdadero. Ese sistema permitía que nobleza y clero sumaran dos votos frente al de la burguesía.",
+      "source": "Capturas aportadas del tema 6, pp. 178–179."
+    },
+    {
+      "id": "051",
+      "block": 6,
+      "q": "¿Qué necesidad de los burgueses favoreció la creación de escuelas urbanas?",
+      "answer": "La necesidad de formación para desarrollar sus negocios.",
+      "minimum": "La necesidad de formación para desarrollar sus negocios.",
+      "source": "Capturas aportadas del tema 6, pp. 180–181."
+    },
+    {
+      "id": "052",
+      "block": 6,
+      "q": "¿De quién dependían las escuelas catedralicias?",
+      "answer": "Del obispo.",
+      "minimum": "Del obispo.",
+      "source": "Capturas aportadas del tema 6, pp. 180–181."
+    },
+    {
+      "id": "053",
+      "block": 6,
+      "q": "¿Quién creaba las escuelas municipales?",
+      "answer": "El ayuntamiento o gobierno municipal.",
+      "minimum": "El ayuntamiento o gobierno municipal.",
+      "source": "Capturas aportadas del tema 6, pp. 180–181."
+    },
+    {
+      "id": "054",
+      "block": 6,
+      "q": "¿Qué buscaban maestros y estudiantes al organizar universidades?",
+      "answer": "Mayor autonomía respecto al obispo y al gobierno municipal.",
+      "minimum": "Mayor autonomía respecto al obispo y al gobierno municipal.",
+      "source": "Capturas aportadas del tema 6, pp. 180–181."
+    },
+    {
+      "id": "055",
+      "block": 6,
+      "q": "¿En qué lengua se realizaban los estudios universitarios medievales?",
+      "answer": "En latín.",
+      "minimum": "En latín.",
+      "source": "Capturas aportadas del tema 6, pp. 180–181."
+    },
+    {
+      "id": "056",
+      "block": 6,
+      "q": "Cita dos universidades medievales mencionadas en el libro.",
+      "answer": "Por ejemplo, Bolonia y Salamanca. También se admiten Oxford y París.",
+      "minimum": "Por ejemplo, Bolonia y Salamanca. También se admiten Oxford y París.",
+      "source": "Capturas aportadas del tema 6, pp. 180–181."
+    },
+    {
+      "id": "057",
+      "block": 6,
+      "q": "¿Qué instrumento ayudaba a los navegantes a orientarse?",
+      "answer": "La brújula náutica.",
+      "minimum": "La brújula náutica.",
+      "source": "Capturas aportadas del tema 6, pp. 180–181."
+    },
+    {
+      "id": "058",
+      "block": 6,
+      "q": "¿Qué eran los portulanos?",
+      "answer": "Cartas náuticas que ayudaban a la navegación.",
+      "minimum": "Cartas náuticas que ayudaban a la navegación.",
+      "source": "Capturas aportadas del tema 6, pp. 180–181."
+    },
+    {
+      "id": "059",
+      "block": 6,
+      "q": "Verdadero o falso y justifica: toda la población accedió a la universidad medieval.",
+      "answer": "Falso. El acceso estaba limitado, especialmente por la posición social, el coste y la exclusión de las mujeres.",
+      "minimum": "Falso. El acceso estaba limitado, especialmente por la posición social, el coste y la exclusión de las mujeres.",
+      "source": "Capturas aportadas del tema 6, pp. 180–181."
+    },
+    {
+      "id": "060",
+      "block": 6,
+      "q": "Verdadero o falso y justifica: en esta época se difundieron en el mundo cristiano europeo el cero y el sistema decimal.",
+      "answer": "Verdadero. Formaron parte de los conocimientos matemáticos que se difundieron.",
+      "minimum": "Verdadero. Formaron parte de los conocimientos matemáticos que se difundieron.",
+      "source": "Capturas aportadas del tema 6, pp. 180–181."
+    },
+    {
+      "id": "061",
+      "block": 7,
+      "q": "¿Por qué el cultivo de tierras marginales no resolvía de forma duradera la falta de alimentos?",
+      "answer": "Porque esas tierras tenían una productividad escasa.",
+      "minimum": "Porque esas tierras tenían una productividad escasa.",
+      "source": "Capturas aportadas del tema 6, pp. 190–191."
+    },
+    {
+      "id": "062",
+      "block": 7,
+      "q": "Cita dos fenómenos meteorológicos que podían causar malas cosechas.",
+      "answer": "Sequías y lluvias excesivas.",
+      "minimum": "Sequías y lluvias excesivas.",
+      "source": "Capturas aportadas del tema 6, pp. 190–191."
+    },
+    {
+      "id": "063",
+      "block": 7,
+      "q": "¿Cómo podía perjudicar a la agricultura el retroceso de la ganadería?",
+      "answer": "Reducía la disponibilidad de animales y de estiércol para fertilizar los campos.",
+      "minimum": "Reducía la disponibilidad de animales y de estiércol para fertilizar los campos.",
+      "source": "Capturas aportadas del tema 6, pp. 190–191."
+    },
+    {
+      "id": "064",
+      "block": 7,
+      "q": "¿Por qué una mala cosecha podía afectar también a la del año siguiente?",
+      "answer": "Porque podía faltar grano para sembrar.",
+      "minimum": "Porque podía faltar grano para sembrar.",
+      "source": "Capturas aportadas del tema 6, pp. 190–191."
+    },
+    {
+      "id": "065",
+      "block": 7,
+      "q": "¿Qué es una hambruna?",
+      "answer": "Una escasez generalizada de alimentos.",
+      "minimum": "Una escasez generalizada de alimentos.",
+      "source": "Capturas aportadas del tema 6, pp. 190–191."
+    },
+    {
+      "id": "066",
+      "block": 7,
+      "q": "¿Qué ocurría con los precios cuando escaseaban los alimentos?",
+      "answer": "Tendían a subir, produciendo carestía.",
+      "minimum": "Tendían a subir, produciendo carestía.",
+      "source": "Capturas aportadas del tema 6, pp. 190–191."
+    },
+    {
+      "id": "067",
+      "block": 7,
+      "q": "¿En qué año sitúa el libro la llegada de la peste negra a puertos mediterráneos europeos?",
+      "answer": "En 1347.",
+      "minimum": "En 1347.",
+      "source": "Capturas aportadas del tema 6, pp. 190–191."
+    },
+    {
+      "id": "068",
+      "block": 7,
+      "q": "Explica una manera en que las guerras agravaban la crisis agrícola.",
+      "answer": "Provocaban saqueos y destrucción o abandono de cultivos, reduciendo la producción de alimentos.",
+      "minimum": "Provocaban saqueos y destrucción o abandono de cultivos, reduciendo la producción de alimentos.",
+      "source": "Capturas aportadas del tema 6, pp. 190–191."
+    },
+    {
+      "id": "069",
+      "block": 7,
+      "q": "Verdadero o falso y justifica: la crisis del siglo XIV tuvo una única causa.",
+      "answer": "Falso. Se combinaron dificultades agrícolas, hambre, epidemias y guerras.",
+      "minimum": "Falso. Se combinaron dificultades agrícolas, hambre, epidemias y guerras.",
+      "source": "Capturas aportadas del tema 6, pp. 190–191."
+    },
+    {
+      "id": "070",
+      "block": 7,
+      "q": "Verdadero o falso y justifica: la despoblación rural podía reducir la producción agrícola.",
+      "answer": "Verdadero. Había menos personas para trabajar los campos y se abandonaban cultivos.",
+      "minimum": "Verdadero. Había menos personas para trabajar los campos y se abandonaban cultivos.",
+      "source": "Capturas aportadas del tema 6, pp. 190–191."
+    },
+    {
+      "id": "071",
+      "block": 8,
+      "q": "Según el conocimiento actual, ¿qué tipo de microorganismo causa la peste?",
+      "answer": "Una bacteria llamada Yersinia pestis.",
+      "minimum": "Una bacteria llamada Yersinia pestis.",
+      "source": "Capturas aportadas del tema 6, pp. 192–193. OMS, ficha Peste: https://www.who.int/es/news-room/fact-sheets/detail/plague (consulta 26-11-2026)."
+    },
+    {
+      "id": "072",
+      "block": 8,
+      "q": "¿Qué parásitos pueden transmitir la peste mediante su picadura?",
+      "answer": "Las pulgas infectadas.",
+      "minimum": "Las pulgas infectadas.",
+      "source": "Capturas aportadas del tema 6, pp. 192–193. OMS, ficha Peste: https://www.who.int/es/news-room/fact-sheets/detail/plague (consulta 26-11-2026)."
+    },
+    {
+      "id": "073",
+      "block": 8,
+      "q": "¿Qué es un bubón?",
+      "answer": "Un ganglio linfático inflamado y doloroso.",
+      "minimum": "Un ganglio linfático inflamado y doloroso.",
+      "source": "Capturas aportadas del tema 6, pp. 192–193. OMS, ficha Peste: https://www.who.int/es/news-room/fact-sheets/detail/plague (consulta 26-11-2026)."
+    },
+    {
+      "id": "074",
+      "block": 8,
+      "q": "¿Qué forma de peste puede transmitirse entre personas mediante partículas respiratorias?",
+      "answer": "La peste neumónica.",
+      "minimum": "La peste neumónica.",
+      "source": "Capturas aportadas del tema 6, pp. 192–193. OMS, ficha Peste: https://www.who.int/es/news-room/fact-sheets/detail/plague (consulta 26-11-2026)."
+    },
+    {
+      "id": "075",
+      "block": 8,
+      "q": "¿Para qué se establecía una cuarentena?",
+      "answer": "Para separar preventivamente a personas o tripulaciones y reducir el riesgo de propagación.",
+      "minimum": "Para separar preventivamente a personas o tripulaciones y reducir el riesgo de propagación.",
+      "source": "Capturas aportadas del tema 6, pp. 192–193."
+    },
+    {
+      "id": "076",
+      "block": 8,
+      "q": "¿Cómo interpretaban muchas personas medievales el origen de la peste?",
+      "answer": "Como un castigo divino por los pecados; era una creencia, no una explicación científica.",
+      "minimum": "Como un castigo divino por los pecados; era una creencia, no una explicación científica.",
+      "source": "Capturas aportadas del tema 6, pp. 192–193."
+    },
+    {
+      "id": "077",
+      "block": 8,
+      "q": "¿Qué hacían los flagelantes para intentar obtener el perdón divino?",
+      "answer": "Se azotaban o flagelaban públicamente.",
+      "minimum": "Se azotaban o flagelaban públicamente.",
+      "source": "Capturas aportadas del tema 6, pp. 192–193."
+    },
+    {
+      "id": "078",
+      "block": 8,
+      "q": "¿Qué obra de Boccaccio describe los efectos sociales de la peste?",
+      "answer": "El Decamerón.",
+      "minimum": "El Decamerón.",
+      "source": "Capturas aportadas del tema 6, pp. 192–193."
+    },
+    {
+      "id": "079",
+      "block": 8,
+      "q": "Verdadero o falso y justifica: atribuir la peste a un castigo divino equivale a identificar su causa bacteriana.",
+      "answer": "Falso. Una es una creencia religiosa histórica y la otra una explicación científica de la enfermedad.",
+      "minimum": "Falso. Una es una creencia religiosa histórica y la otra una explicación científica de la enfermedad.",
+      "source": "Capturas aportadas del tema 6, pp. 192–193."
+    },
+    {
+      "id": "080",
+      "block": 8,
+      "q": "Verdadero o falso y justifica: la peste afectó solo a la salud y no alteró el trabajo ni los cuidados familiares.",
+      "answer": "Falso. También alteró la actividad económica y las relaciones y cuidados entre personas.",
+      "minimum": "Falso. También alteró la actividad económica y las relaciones y cuidados entre personas.",
+      "source": "Capturas aportadas del tema 6, pp. 192–193."
+    },
+    {
+      "id": "081",
+      "block": 9,
+      "q": "¿Por qué algunos señores aumentaron las cargas sobre los campesinos durante la crisis?",
+      "answer": "Porque habían disminuido sus rentas y trataron de compensar esa pérdida.",
+      "minimum": "Porque habían disminuido sus rentas y trataron de compensar esa pérdida.",
+      "source": "Capturas aportadas del tema 6, pp. 194–195."
+    },
+    {
+      "id": "082",
+      "block": 9,
+      "q": "¿Qué pretendían eliminar las revueltas campesinas antiseñoriales?",
+      "answer": "Las cargas y obligaciones feudales que pesaban sobre el campesinado.",
+      "minimum": "Las cargas y obligaciones feudales que pesaban sobre el campesinado.",
+      "source": "Capturas aportadas del tema 6, pp. 194–195."
+    },
+    {
+      "id": "083",
+      "block": 9,
+      "q": "¿Cómo se llamó la revuelta campesina francesa de 1358?",
+      "answer": "La Jacquerie.",
+      "minimum": "La Jacquerie.",
+      "source": "Capturas aportadas del tema 6, pp. 194–195."
+    },
+    {
+      "id": "084",
+      "block": 9,
+      "q": "¿Con qué dirigente se relaciona la revuelta campesina inglesa de 1381?",
+      "answer": "Con Wat Tyler.",
+      "minimum": "Con Wat Tyler.",
+      "source": "Capturas aportadas del tema 6, pp. 194–195."
+    },
+    {
+      "id": "085",
+      "block": 9,
+      "q": "Cita dos problemas que favorecían las revueltas urbanas.",
+      "answer": "Por ejemplo, escasez de alimentos y desempleo. También se admiten subida de precios o malas condiciones de vida.",
+      "minimum": "Por ejemplo, escasez de alimentos y desempleo. También se admiten subida de precios o malas condiciones de vida.",
+      "source": "Capturas aportadas del tema 6, pp. 194–195."
+    },
+    {
+      "id": "086",
+      "block": 9,
+      "q": "¿Qué reclamación política planteaban las clases populares urbanas?",
+      "answer": "Mayor participación en el gobierno de la ciudad.",
+      "minimum": "Mayor participación en el gobierno de la ciudad.",
+      "source": "Capturas aportadas del tema 6, pp. 194–195."
+    },
+    {
+      "id": "087",
+      "block": 9,
+      "q": "¿Qué es el hacinamiento?",
+      "answer": "La acumulación de muchas personas en un espacio insuficiente.",
+      "minimum": "La acumulación de muchas personas en un espacio insuficiente.",
+      "source": "Capturas aportadas del tema 6, pp. 194–195."
+    },
+    {
+      "id": "088",
+      "block": 9,
+      "q": "¿Qué minoría sufrió acusaciones falsas relacionadas con la peste?",
+      "answer": "Las comunidades judías.",
+      "minimum": "Las comunidades judías.",
+      "source": "Capturas aportadas del tema 6, pp. 194–195."
+    },
+    {
+      "id": "089",
+      "block": 9,
+      "q": "Verdadero o falso y justifica: las revueltas urbanas se dirigían frecuentemente contra la alta burguesía que gobernaba las ciudades.",
+      "answer": "Verdadero. Se protestaba contra quienes concentraban el poder y se reclamaban mejoras.",
+      "minimum": "Verdadero. Se protestaba contra quienes concentraban el poder y se reclamaban mejoras.",
+      "source": "Capturas aportadas del tema 6, pp. 194–195."
+    },
+    {
+      "id": "090",
+      "block": 9,
+      "q": "Verdadero o falso y justifica: la mayoría de las revueltas consiguió imponer todas sus demandas.",
+      "answer": "Falso. La mayoría fue reprimida y los grupos privilegiados mantuvieron su poder.",
+      "minimum": "Falso. La mayoría fue reprimida y los grupos privilegiados mantuvieron su poder.",
+      "source": "Capturas aportadas del tema 6, pp. 194–195."
+    },
+    {
+      "id": "091",
+      "block": 10,
+      "q": "¿Qué dos monarquías se enfrentaron en la guerra de los Cien Años?",
+      "answer": "Francia e Inglaterra.",
+      "minimum": "Francia e Inglaterra.",
+      "source": "Capturas aportadas del tema 6, pp. 196–197."
+    },
+    {
+      "id": "092",
+      "block": 10,
+      "q": "¿Entre qué años se desarrolló la guerra de los Cien Años?",
+      "answer": "Entre 1337 y 1453.",
+      "minimum": "Entre 1337 y 1453.",
+      "source": "Capturas aportadas del tema 6, pp. 196–197."
+    },
+    {
+      "id": "093",
+      "block": 10,
+      "q": "¿Qué pretensión dinástica inglesa contribuyó al conflicto?",
+      "answer": "La pretensión de los reyes ingleses de ocupar la Corona de Francia.",
+      "minimum": "La pretensión de los reyes ingleses de ocupar la Corona de Francia.",
+      "source": "Capturas aportadas del tema 6, pp. 196–197."
+    },
+    {
+      "id": "094",
+      "block": 10,
+      "q": "¿Por qué Flandes tenía importancia económica para los ingleses?",
+      "answer": "Porque compraba lana inglesa para su industria textil.",
+      "minimum": "Porque compraba lana inglesa para su industria textil.",
+      "source": "Capturas aportadas del tema 6, pp. 196–197."
+    },
+    {
+      "id": "095",
+      "block": 10,
+      "q": "¿En qué país se libró la mayor parte de las batallas de esta guerra?",
+      "answer": "En Francia.",
+      "minimum": "En Francia.",
+      "source": "Capturas aportadas del tema 6, pp. 196–197."
+    },
+    {
+      "id": "096",
+      "block": 10,
+      "q": "¿Cómo afectaban los impuestos de guerra a la población?",
+      "answer": "Aumentaban sus cargas económicas y alimentaban el malestar.",
+      "minimum": "Aumentaban sus cargas económicas y alimentaban el malestar.",
+      "source": "Capturas aportadas del tema 6, pp. 196–197."
+    },
+    {
+      "id": "097",
+      "block": 10,
+      "q": "¿Qué monarquía salió vencedora de la guerra de los Cien Años?",
+      "answer": "La monarquía francesa.",
+      "minimum": "La monarquía francesa.",
+      "source": "Capturas aportadas del tema 6, pp. 196–197."
+    },
+    {
+      "id": "098",
+      "block": 10,
+      "q": "¿Por qué la imprenta facilitó la difusión de la cultura?",
+      "answer": "Porque permitió producir más copias de textos en menos tiempo.",
+      "minimum": "Porque permitió producir más copias de textos en menos tiempo.",
+      "source": "Capturas aportadas del tema 6, pp. 196–197."
+    },
+    {
+      "id": "099",
+      "block": 10,
+      "q": "Verdadero o falso y justifica: el final de la Edad Media fue una etapa sin avances culturales o técnicos.",
+      "answer": "Falso. Continuaron los cambios culturales y técnicos, incluida la difusión de la imprenta.",
+      "minimum": "Falso. Continuaron los cambios culturales y técnicos, incluida la difusión de la imprenta.",
+      "source": "Capturas aportadas del tema 6, pp. 196–197."
+    },
+    {
+      "id": "100",
+      "block": 10,
+      "q": "Verdadero o falso y justifica: en 1453 los otomanos tomaron Constantinopla.",
+      "answer": "Verdadero. Esa conquista puso fin al Imperio bizantino.",
+      "minimum": "Verdadero. Esa conquista puso fin al Imperio bizantino.",
+      "source": "Capturas aportadas del tema 6, pp. 196–197."
+    }
+  ],
+  "questionPolicy": "No repetir el identificador dentro del mismo duelo. Se permite volver a usarlo en otros duelos.",
+  "sources": [
+    "Capturas proporcionadas por el profesor: tema 6, pp. 168–181 y 190–197.",
+    "Organización Mundial de la Salud, Peste: https://www.who.int/es/news-room/fact-sheets/detail/plague. Consulta 26 de noviembre de 2026."
+  ],
+  "notes": [
+    "Los apartados 7–10 de la numeración original del libro no forman parte de las capturas seleccionadas.",
+    "Los contenidos sobre transmisión distinguen la peste bubónica de la neumónica.",
+    "Se aceptan formulaciones equivalentes a las respuestas de referencia; en las preguntas con varios ejemplos basta el número solicitado."
+  ]
+}

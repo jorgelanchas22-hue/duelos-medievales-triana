@@ -1,0 +1,141 @@
+{
+  "rules": {
+    "duelosHistoria": {
+      ".read": true,
+      ".write": "auth != null && auth.token.email == 'jorge.lanchas@triana.salesianos.edu'"
+    },
+    "duelosMedievalesV1": {
+      ".read": "auth != null && auth.token.email_verified == true && (auth.token.email == 'jorgelanchas22@gmail.com' || auth.token.email == 'jorge.lanchas@triana.salesianos.edu')",
+      ".write": "auth != null && auth.token.email_verified == true && (auth.token.email == 'jorgelanchas22@gmail.com' || auth.token.email == 'jorge.lanchas@triana.salesianos.edu')",
+      "profiles": {
+        "$cl": {
+          ".read": "auth != null && root.child('duelosMedievalesV1').child('bindings').child(auth.uid).child('classid').val() == $cl && root.child('duelosMedievalesV1').child('accessCodes').child(root.child('duelosMedievalesV1').child('bindings').child(auth.uid).child('code').val()).child('enabled').val() == true"
+        }
+      },
+      "private": {
+        "$cl": {
+          "$sid": {
+            ".read": "auth != null && root.child('duelosMedievalesV1').child('bindings').child(auth.uid).child('classid').val() == $cl && root.child('duelosMedievalesV1').child('accessCodes').child(root.child('duelosMedievalesV1').child('bindings').child(auth.uid).child('code').val()).child('enabled').val() == true && root.child('duelosMedievalesV1').child('bindings').child(auth.uid).child('student').val() == $sid"
+          }
+        }
+      },
+      "classes": {
+        "$cl": {
+          ".read": "auth != null && root.child('duelosMedievalesV1').child('bindings').child(auth.uid).child('classid').val() == $cl && root.child('duelosMedievalesV1').child('accessCodes').child(root.child('duelosMedievalesV1').child('bindings').child(auth.uid).child('code').val()).child('enabled').val() == true"
+        }
+      },
+      "accessCodes": {
+        "$code": {
+          ".read": "auth != null"
+        }
+      },
+      "bindings": {
+        "$uid": {
+          ".read": "auth != null && auth.uid == $uid",
+          ".write": "auth != null && auth.uid == $uid && newData.exists() && root.child('duelosMedievalesV1').child('accessCodes').child(newData.child('code').val()).child('enabled').val() == true && newData.child('classid').val() == root.child('duelosMedievalesV1').child('accessCodes').child(newData.child('code').val()).child('classid').val() && newData.child('student').val() == root.child('duelosMedievalesV1').child('accessCodes').child(newData.child('code').val()).child('student').val()",
+          ".validate": "newData.hasChildren(['classid','student','code'])",
+          "classid": {
+            ".validate": "newData.isString()"
+          },
+          "student": {
+            ".validate": "newData.isString()"
+          },
+          "code": {
+            ".validate": "newData.isString() && newData.val().length == 8"
+          },
+          "$other": {
+            ".validate": false
+          }
+        }
+      },
+      "rooms": {
+        "$cl": {
+          ".read": "auth != null && root.child('duelosMedievalesV1').child('bindings').child(auth.uid).child('classid').val() == $cl && root.child('duelosMedievalesV1').child('accessCodes').child(root.child('duelosMedievalesV1').child('bindings').child(auth.uid).child('code').val()).child('enabled').val() == true",
+          "$room": {
+            ".write": "auth != null && root.child('duelosMedievalesV1').child('bindings').child(auth.uid).child('classid').val() == $cl && root.child('duelosMedievalesV1').child('accessCodes').child(root.child('duelosMedievalesV1').child('bindings').child(auth.uid).child('code').val()).child('enabled').val() == true && !data.exists() && newData.exists() && (newData.child('p0').val() == root.child('duelosMedievalesV1').child('bindings').child(auth.uid).child('student').val() || newData.child('p1').val() == root.child('duelosMedievalesV1').child('bindings').child(auth.uid).child('student').val()) && newData.child('creator').val() == root.child('duelosMedievalesV1').child('bindings').child(auth.uid).child('student').val()",
+            ".validate": "newData.hasChildren(['id','classid','p0','p1','name0','name1','creator','blocks','day','created']) && newData.child('blocks').hasChildren()",
+            "id": {
+              ".validate": "newData.val() == $room && $room == newData.parent().child('p0').val()+'_'+newData.parent().child('p1').val()"
+            },
+            "classid": {
+              ".validate": "newData.val() == $cl"
+            },
+            "p0": {
+              ".validate": "newData.isString() && root.child('duelosMedievalesV1').child('profiles').child($cl).child(newData.val()).exists() && root.child('duelosMedievalesV1').child('profiles').child($cl).child(newData.val()).child('available').val() == true && root.child('duelosMedievalesV1').child('profiles').child($cl).child(newData.val()).child('order').val() < root.child('duelosMedievalesV1').child('profiles').child($cl).child(newData.parent().child('p1').val()).child('order').val()"
+            },
+            "p1": {
+              ".validate": "newData.isString() && root.child('duelosMedievalesV1').child('profiles').child($cl).child(newData.val()).exists() && root.child('duelosMedievalesV1').child('profiles').child($cl).child(newData.val()).child('available').val() == true"
+            },
+            "name0": {
+              ".validate": "newData.val() == root.child('duelosMedievalesV1').child('profiles').child($cl).child(newData.parent().child('p0').val()).child('name').val()"
+            },
+            "name1": {
+              ".validate": "newData.val() == root.child('duelosMedievalesV1').child('profiles').child($cl).child(newData.parent().child('p1').val()).child('name').val()"
+            },
+            "creator": {
+              ".validate": "newData.val() == root.child('duelosMedievalesV1').child('bindings').child(auth.uid).child('student').val()"
+            },
+            "day": {
+              ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 3"
+            },
+            "created": {
+              ".validate": "newData.isNumber() && newData.val() <= now+60000 && newData.val() >= now-300000"
+            },
+            "blocks": {
+              "$block": {
+                ".validate": "($block == '1' || $block == '2' || $block == '3' || $block == '4' || $block == '5' || $block == '6' || $block == '7' || $block == '8' || $block == '9' || $block == '10') && newData.val() == true && root.child('duelosMedievalesV1').child('profiles').child($cl).child(newData.parent().parent().child('p0').val()).child('approved').child($block).val() == true && root.child('duelosMedievalesV1').child('profiles').child($cl).child(newData.parent().parent().child('p1').val()).child('approved').child($block).val() == true"
+              }
+            },
+            "$other": {
+              ".validate": false
+            }
+          }
+        }
+      },
+      "events": {
+        "$cl": {
+          ".read": "auth != null && root.child('duelosMedievalesV1').child('bindings').child(auth.uid).child('classid').val() == $cl && root.child('duelosMedievalesV1').child('accessCodes').child(root.child('duelosMedievalesV1').child('bindings').child(auth.uid).child('code').val()).child('enabled').val() == true",
+          "$room": {
+            "$event": {
+              ".write": "auth != null && root.child('duelosMedievalesV1').child('bindings').child(auth.uid).child('classid').val() == $cl && root.child('duelosMedievalesV1').child('accessCodes').child(root.child('duelosMedievalesV1').child('bindings').child(auth.uid).child('code').val()).child('enabled').val() == true && (root.child('duelosMedievalesV1').child('bindings').child(auth.uid).child('student').val() == root.child('duelosMedievalesV1').child('rooms').child($cl).child($room).child('p0').val() || root.child('duelosMedievalesV1').child('bindings').child(auth.uid).child('student').val() == root.child('duelosMedievalesV1').child('rooms').child($cl).child($room).child('p1').val()) && !data.exists() && newData.exists() && newData.child('actor').val() == root.child('duelosMedievalesV1').child('bindings').child(auth.uid).child('student').val()",
+              ".validate": "newData.hasChildren(['actor','type','ts'])",
+              "actor": {
+                ".validate": "newData.isString()"
+              },
+              "type": {
+                ".validate": "(auth != null && auth.token.email_verified == true && (auth.token.email == 'jorgelanchas22@gmail.com' || auth.token.email == 'jorge.lanchas@triana.salesianos.edu')) || (newData.isString() && (newData.val() == 'join' || newData.val() == 'start' || newData.val() == 'question' || newData.val() == 'attempt' || newData.val() == 'propose' || newData.val() == 'accept' || newData.val() == 'confirm' || newData.val() == 'dispute'))"
+              },
+              "ts": {
+                ".validate": "newData.isNumber() && newData.val() == now"
+              },
+              "payload": {
+                ".validate": "newData.hasChildren()",
+                "first": {
+                  ".validate": "newData.isString() && newData.val().length <= 64"
+                },
+                "question": {
+                  ".validate": "newData.isString() && newData.val().matches(/^[0-9]{3}$/)"
+                },
+                "outcome": {
+                  ".validate": "newData.val() == 'receiver' || newData.val() == 'asker' || newData.val() == 'bothwrong'"
+                },
+                "issue": {
+                  ".validate": "newData.isString() && newData.val().length <= 500"
+                },
+                "$other": {
+                  ".validate": false
+                },
+                "reason": {
+                  ".validate": "newData.isString() && newData.val().length <= 500"
+                }
+              },
+              "$other": {
+                ".validate": false
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
