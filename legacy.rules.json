@@ -1,0 +1,54 @@
+{
+  "rules": {
+    "duelosHistoria": {
+      ".read": "auth != null",
+      ".write": "auth != null && auth.token.email == 'jorge.lanchas@triana.salesianos.edu'"
+    },
+    "duelosT6": {
+      ".write": "auth != null && auth.token.email == 'jorge.lanchas@triana.salesianos.edu'",
+      "config": {
+        ".read": "auth != null && auth.token.email.endsWith('@triana.salesianos.edu')"
+      },
+      "alumnos": {
+        ".read": "auth != null && auth.token.email.endsWith('@triana.salesianos.edu')"
+      },
+      "asistencia": {
+        ".read": "auth != null && auth.token.email.endsWith('@triana.salesianos.edu')"
+      },
+      "apuntes": {
+        ".read": "auth != null && auth.token.email.endsWith('@triana.salesianos.edu')",
+        "$clase": {
+          "$alumno": {
+            "$bloque": {
+              ".write": "auth != null && $alumno == auth.token.email.replace('.', ',') && ((!data.exists() && newData.child('estado').val() == 'pendiente') || newData.child('estado').val() == data.child('estado').val())"
+            }
+          }
+        }
+      },
+      "duelos": {
+        ".read": "auth != null && auth.token.email.endsWith('@triana.salesianos.edu')",
+        "$clase": {
+          "$par": {
+            ".write": "auth != null && ($par.beginsWith(auth.token.email.replace('.', ',') + '|') || $par.endsWith('|' + auth.token.email.replace('.', ',')))"
+          }
+        }
+      },
+      "notas": {
+        ".read": "auth != null && auth.token.email == 'jorge.lanchas@triana.salesianos.edu'",
+        "$clase": {
+          "$alumno": {
+            ".read": "auth != null && $alumno == auth.token.email.replace('.', ',')"
+          }
+        }
+      },
+      "incidencias": {
+        ".read": "auth != null && auth.token.email == 'jorge.lanchas@triana.salesianos.edu'",
+        "$clase": {
+          "$id": {
+            ".write": "auth != null && !data.exists() && (newData.child('duelo').val().beginsWith(auth.token.email.replace('.', ',') + '|') || newData.child('duelo').val().endsWith('|' + auth.token.email.replace('.', ',')))"
+          }
+        }
+      }
+    }
+  }
+}

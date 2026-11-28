@@ -31,4 +31,7 @@ v['rules']['duelosMedievalesV1']['rooms']['$cl']['$room']['$other']={'.validate'
 typ=v['rules']['duelosMedievalesV1']['events']['$cl']['$room']['$event']['type']
 typ['.validate']='('+T+") || ("+typ['.validate']+")"
 v['rules']['duelosMedievalesV1']['events']['$cl']['$room']['$event']['payload']['reason']={'.validate':"newData.isString() && newData.val().length <= 500"}
-pathlib.Path('database.rules.json').write_text(json.dumps(v,ensure_ascii=False,indent=2))
+legacy=json.loads(pathlib.Path('legacy.rules.json').read_text())
+legacy['rules']['duelosMedievalesV1']=v['rules']['duelosMedievalesV1']
+pathlib.Path('database.rules.json').write_text(json.dumps(legacy,ensure_ascii=False,indent=2))
+
